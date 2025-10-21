@@ -1,0 +1,15 @@
+D:\Cursova\CineShelf.Application\bin\Release\net8.0\CineShelf.Application.deps.json
+D:\Cursova\CineShelf.Application\bin\Release\net8.0\CineShelf.Application.dll
+D:\Cursova\CineShelf.Application\bin\Release\net8.0\CineShelf.Application.pdb
+D:\Cursova\CineShelf.Application\bin\Release\net8.0\CineShelf.Domain.dll
+D:\Cursova\CineShelf.Application\bin\Release\net8.0\CineShelf.Domain.pdb
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.csproj.AssemblyReference.cache
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.AssemblyInfoInputs.cache
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.AssemblyInfo.cs
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.csproj.CoreCompileInputs.cache
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShel.AD073F56.Up2Date
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.dll
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\refint\CineShelf.Application.dll
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\CineShelf.Application.pdb
+D:\Cursova\CineShelf.Application\obj\Release\net8.0\ref\CineShelf.Application.dll

@@ -1,0 +1,75 @@
+﻿<Window x:Class="CineShelf.Wpf.Views.AddMovieWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Add Movie"
+        Width="400"
+        MinWidth="360"
+        MaxWidth="500"
+        SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+
+    <Border CornerRadius="16" Padding="24" Background="#222">
+        <StackPanel>
+            <TextBlock Text="Add Movie"
+                       FontSize="20"
+                       FontWeight="Bold"
+                       Foreground="White"
+                       Margin="0,0,0,16"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="Title:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <TextBox Text="{Binding Title, UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True}" Margin="0,0,0,4"/>
+
+            <TextBlock Text="Year:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <TextBox Text="{Binding Year, UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True}" Margin="0,0,0,4"/>
+
+            <TextBlock Text="Genres:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <TextBox Text="{Binding Genres, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,4" ToolTip="Comma-separated genres"/>
+
+            <TextBlock Text="Director:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <TextBox Text="{Binding Director, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,4"/>
+
+            <TextBlock Text="Actors:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <TextBox Text="{Binding Actors, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,4" ToolTip="Comma-separated actors"/>
+
+            <TextBlock Text="Description:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <TextBox Text="{Binding Description, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,4" AcceptsReturn="True" Height="60" TextWrapping="Wrap"/>
+
+            <TextBlock Text="Personal Rating (0-10):" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4" VerticalAlignment="Center">
+                <TextBox Text="{Binding PersonalRating, UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True}"
+                         Width="50"
+                         HorizontalAlignment="Left"
+                         VerticalAlignment="Center"/>
+                <TextBlock Text="/10" Margin="4,0,0,0" Foreground="White" VerticalAlignment="Center"/>
+            </StackPanel>
+
+            <TextBlock Text="Poster:" Margin="0,8,0,2" FontWeight="SemiBold" Foreground="White"/>
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Choose Image..." Command="{Binding ChoosePosterCommand}" Margin="0,0,8,0"/>
+                <TextBlock Text="{Binding PosterPath}" VerticalAlignment="Center" Foreground="Gray"/>
+            </StackPanel>
+            <Image Source="{Binding PosterPath}" Height="140" Width="100" Margin="0,8,0,0"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+                <Button Content="Save"
+                        Command="{Binding SaveCommand}"
+                        FontSize="12"
+                        Width="90" Height="32"
+                        Margin="0,0,8,0"
+                        Background="Red"
+                        Foreground="White"/>
+                <Button Content="Cancel"
+                        Command="{Binding CancelCommand}"
+                        Style="{StaticResource TopBarButton}"
+                        FontSize="12"
+                        Width="90" Height="32"
+                        Background="#222"                 
+                        Foreground="White"
+                        BorderBrush="#888"
+                        BorderThickness="1"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

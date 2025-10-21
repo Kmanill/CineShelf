@@ -1,0 +1,87 @@
+﻿<Window x:Class="CineShelf.Wpf.Views.MovieDetailsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:conv="clr-namespace:CineShelf.Wpf.Converters"
+        Title="Movie Details"
+        Width="420"
+        MinWidth="380"
+        MaxWidth="480"
+        SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="{StaticResource Brush.Bg1}"
+        Foreground="{StaticResource Brush.Fg1}">
+
+    <Window.Resources>
+        <conv:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+        <conv:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibilityConverter"/>
+    </Window.Resources>
+
+    <Border Background="{StaticResource Brush.Bg1}" CornerRadius="16" Padding="24">
+        <StackPanel>
+            <TextBlock Text="{Binding Movie.Title, Mode=OneWay}"
+                       Style="{StaticResource H1}"
+                       Margin="0,0,0,12"
+                       TextWrapping="Wrap"/>
+
+            <StackPanel Orientation="Vertical">
+                <TextBlock Margin="0,0,0,4">
+                    <Run Text="Year: " FontWeight="SemiBold" Foreground="{StaticResource Brush.Fg2}" />
+                    <Run Text="{Binding Movie.Year, Mode=OneWay}" />
+                </TextBlock>
+
+                <TextBlock Margin="0,0,0,4" FontWeight="Bold" FontSize="14">
+                    <Run Text="Rating: " Foreground="{StaticResource Brush.Warn}"/>
+                    <Run Text="{Binding RatingOutOf10, Mode=OneWay}" Foreground="{StaticResource Brush.Fg1}"/>
+                </TextBlock>
+
+                <!-- Genres -->
+                <TextBlock Margin="0,0,0,4" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="34">
+                    <Run Text="Genres: " FontWeight="SemiBold" Foreground="{StaticResource Brush.Fg2}" />
+                    <Run Text="{Binding GenresString, Mode=OneWay}" />
+                </TextBlock>
+
+                <TextBlock Margin="0,0,0,4" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="34">
+                    <Run Text="Director: " FontWeight="SemiBold" Foreground="{StaticResource Brush.Fg2}" />
+                    <Run Text="{Binding Director, Mode=OneWay}" />
+                </TextBlock>
+
+                <TextBlock Margin="0,0,0,4" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="34">
+                    <Run Text="Actors: " FontWeight="SemiBold" Foreground="{StaticResource Brush.Fg2}" />
+                    <Run Text="{Binding Actors, Mode=OneWay}" />
+                </TextBlock>
+
+                <TextBlock Text="Description:" FontWeight="SemiBold" Margin="0,10,0,0" Foreground="{StaticResource Brush.Fg2}"/>
+                <TextBlock Text="{Binding Movie.Description, Mode=OneWay}" TextWrapping="Wrap" Margin="0,2,0,0" Foreground="{StaticResource Brush.Fg1}" MaxHeight="85" TextTrimming="WordEllipsis"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+                <Button Content="{Binding WatchlistButtonText, Mode=OneWay}"
+                        Command="{Binding ToggleWatchlistCommand}"
+                        Style="{StaticResource AccentButton}"
+                        FontSize="12"
+                        Width="110" Height="32"
+                        Margin="0,0,8,0"/>
+                <Button Content="Edit"
+                        Command="{Binding EditMovieCommand}"
+                        Style="{StaticResource TopBarButton}"
+                        FontSize="12"
+                        Width="70" Height="32"
+                        Margin="0,0,8,0"
+                        Visibility="{Binding IsAdmin, Converter={StaticResource InverseBoolToVisibilityConverter}}"/>
+                <Button Content="Delete"
+                        Command="{Binding DeleteMovieCommand}"
+                        Style="{StaticResource TopBarButton}"
+                        FontSize="12"
+                        Width="70" Height="32"
+                        Margin="0,0,8,0"
+                        Visibility="{Binding IsAdmin, Converter={StaticResource InverseBoolToVisibilityConverter}}"/>
+                <Button Content="Close"
+                        Click="Close_Click"
+                        Style="{StaticResource TopBarButton}"
+                        FontSize="12"
+                        Width="70" Height="32"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

@@ -1,0 +1,56 @@
+﻿<Window x:Class="CineShelf.Wpf.Views.Auth.SignUpWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Create account"
+        Width="380" Height="320"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Background="{StaticResource Brush.Bg0}">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Create account"
+               FontSize="18"
+               FontWeight="Bold"
+               Foreground="{StaticResource Brush.Fg0}"
+               Margin="0,0,0,12"/>
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Username" Margin="0,0,0,4" Foreground="{StaticResource Brush.Fg1}"/>
+            <TextBox x:Name="UsernameBox" MinWidth="260" Margin="0,0,0,8"/>
+
+            <TextBlock Text="Email (optional)" Margin="0,8,0,4" Foreground="{StaticResource Brush.Fg1}"/>
+            <TextBox x:Name="EmailBox" MinWidth="260" Margin="0,0,0,8"/>
+
+            <TextBlock Text="Password" Margin="0,8,0,4" Foreground="{StaticResource Brush.Fg1}"/>
+            <PasswordBox x:Name="PassBox" MinWidth="260"/>
+
+            <TextBlock x:Name="ErrorText"
+                 Margin="0,12,0,0"
+                 Foreground="{StaticResource Brush.Danger}"
+                 Visibility="Collapsed"
+                 TextWrapping="Wrap"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="Sign in"
+                    Style="{StaticResource TopBarButton}"
+                    Margin="0,0,8,0"
+                    Click="SignIn_Click"/>
+            <Button Content="Cancel"
+                    Style="{StaticResource TopBarButton}"
+                    Margin="0,0,8,0"
+                    IsCancel="True"
+                    Click="Cancel_Click"/>
+            <Button Content="Sign up"
+                    Style="{StaticResource AccentButton}"
+                    IsDefault="True"
+                    Click="SignUp_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

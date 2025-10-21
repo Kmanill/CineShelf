@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nKQh4Cz5caDZ2S2pTXgRxKQXZQjtEo6RxbthfufC/PF9S3CtmPYXINDPrEuwtjFiZYzq8rfxCPU9dQbUpazi6g==",
+  "success": true,
+  "projectFilePath": "D:\\Cursova\\CineShelf.Application\\CineShelf.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\danuk\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\danuk\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

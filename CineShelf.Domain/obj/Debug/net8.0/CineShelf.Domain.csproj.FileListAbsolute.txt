@@ -1,0 +1,11 @@
+D:\Cursova\CineShelf.Domain\bin\Debug\net8.0\CineShelf.Domain.deps.json
+D:\Cursova\CineShelf.Domain\bin\Debug\net8.0\CineShelf.Domain.dll
+D:\Cursova\CineShelf.Domain\bin\Debug\net8.0\CineShelf.Domain.pdb
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\CineShelf.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\CineShelf.Domain.AssemblyInfoInputs.cache
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\CineShelf.Domain.AssemblyInfo.cs
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\CineShelf.Domain.csproj.CoreCompileInputs.cache
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\CineShelf.Domain.dll
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\refint\CineShelf.Domain.dll
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\CineShelf.Domain.pdb
+D:\Cursova\CineShelf.Domain\obj\Debug\net8.0\ref\CineShelf.Domain.dll

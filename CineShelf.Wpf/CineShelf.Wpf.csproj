@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<RootNamespace>CineShelf.Wpf</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\CineShelf.Domain\CineShelf.Domain.csproj" />
+		<ProjectReference Include="..\CineShelf.Application\CineShelf.Application.csproj" />
+		<ProjectReference Include="..\CineShelf.Infrastructure\CineShelf.Infrastructure.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.11">
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		  <PrivateAssets>all</PrivateAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Update="Views\Auth\SignInWindow.xaml.cs">
+			<DependentUpon>SignInWindow.xaml</DependentUpon>
+		</Compile>
+		<Compile Update="Views\Auth\SignUpWindow.xaml.cs">
+			<DependentUpon>SignUpWindow.xaml</DependentUpon>
+		</Compile>
+	</ItemGroup>
+
+</Project>
